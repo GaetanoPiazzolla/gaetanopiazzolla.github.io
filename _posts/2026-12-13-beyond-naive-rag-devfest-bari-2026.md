@@ -17,7 +17,7 @@ More than anything, it reminded me that there are still people who believe deepl
 
 The talks were top-notch, the room was full of curious students and engineers, and the Q&A sparked sharp, grounded conversations. It felt refreshing to discuss where AI is actually heading with credible practitioners, rather than reading the latest Reddit hot take from someone who spawned seven hundred subagents to clone GTA 6 on their desktop and immediately started lecturing everyone with *"It's over"*, *"It's insane"*, and *"We are cooked"*.
 
-A huge thank-you goes to **[Fabio Montagna](https://www.linkedin.com/in/fabio-montagna/)** (AI Lead and co-author of *Knowledge Graphs and LLMs in Action*, Manning) for sharing the stage, his expertise, and weeks of benchmark iterations with me — *and yes, Fabio, I forgot to give you your book back!*
+A huge thank-you goes to **[Fabio Montagna](https://www.linkedin.com/in/fabiomontagna/)** (AI Lead and co-author of *Knowledge Graphs and LLMs in Action*, Manning) for sharing the stage, his expertise, and weeks of benchmark iterations with me — *and yes, Fabio, I forgot to give you your book back!*
 
 {% include image.html src="/assets/devfest-bari-2026-stage.jpg" alt="Fabio Montagna and Gaetano Piazzolla on stage at Google DevFest Bari 2026" caption="On stage with Fabio Montagna at Google DevFest Bari 2026 — Beyond Naive RAG: GraphRAG in Action" %}
 
